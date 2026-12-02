@@ -1,0 +1,13 @@
+{
+  "experiment_type": "time_prediction_v6",
+  "model": "qwen3.5-27b",
+  "temperature": 0.8,
+  "repetitions": 8,
+  "total_trials": 1920,
+  "successful_trials": 1920,
+  "success_rate": 1.0,
+  "elapsed_minutes": 81.48889849980672,
+  "true_delay_method": "dynamic_sampling",
+  "design": "4_cost_x_4_dist_paired_3_anchor_60_trials_per_block",
+  "negative_delays_allowed": true
+}
